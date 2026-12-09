@@ -1,0 +1,25 @@
+# Compiled binaries and build artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+
+# Temporary and editor files
+*.tmp
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large / generated media and duplicate transfer outputs
+*.mp4
+Experiment_12_TCP_MediaTransfer/received_*
+Experiment_10_TCP_File_Transfer/received_file.txt
+Experiment_13_UDP_FileTransfer/received_sample.txt
+
+# Excluded real-network packet capture (keep *.pcapng experiment captures)
+Experiment_17_Packet_Analysis/capture.pcap
+
+# Excluded older duplicate Wireshark draft folder
+CN_Lab_Wireshark_READMEs/

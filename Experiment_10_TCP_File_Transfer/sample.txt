@@ -1,0 +1,3 @@
+This is a TCP file transfer practical.
+The file is being sent from the client to the server.
+TCP provides reliable and ordered data delivery.
